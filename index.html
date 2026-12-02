@@ -1000,7 +1000,6 @@ $("#nextBtn").onclick = () => {
   if (key === "confirm") return doSubmit();
   goStep(stepIdx + 1);
 };
-const autoNext = () => setTimeout(() => goStep(stepIdx + 1), 260);
 
 /* 1 店舗 */
 function renderStores() {
@@ -1014,7 +1013,7 @@ function renderStores() {
         </div>
       </div>
     </button>`).join("");
-  $$("#pickStore .sc").forEach(b => b.onclick = () => { selectStore(b.dataset.id, true); renderStores(); updateFoot(); autoNext(); });
+  $$("#pickStore .sc").forEach(b => b.onclick = () => { selectStore(b.dataset.id, true); renderStores(); updateFoot(); });
 }
 function selectStore(id, userAction) {
   if (state.store !== id) { state.day = null; state.time = null; }
@@ -1118,7 +1117,7 @@ function renderYears() {
   $$("#pickYears .opt").forEach(b => b.onclick = () => {
     state.years = b.textContent;
     $$("#pickYears .opt").forEach(x => x.setAttribute("aria-pressed", x === b));
-    updateFoot(); autoNext();
+    updateFoot();
   });
 }
 /* 6 連絡先 */
