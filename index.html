@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>12月限定 修理キャンペーン｜テルル東川口店・テルル新越谷店</title>
+<meta name="description" content="スマホ・タブレット・ゲーム機の修理が12月限定でおトクに。修理総額から1,000円割引＋ガラスコーティング無料。待ち時間は親子でお絵描きトート作り（東川口店）や併設カフェ（新越谷店）で。">
+<meta name="theme-color" content="#E3245A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --crimson:#E3245A;
+  --crimson-deep:#B8133F;
+  --crimson-soft:#F9C9D6;
+  --blush:#FFF1F5;
+  --ink:#1D1B22;
+  --ink-2:#4A4752;
+  --mist:#F4F3F6;
+  --line:#E7E3EA;
+  --white:#FFFFFF;
+  --kawa:#1E8A7A;      /* 東川口：ワークショップ */
+  --kawa-soft:#E3F4F1;
+  --koshi:#8A5A3B;     /* 新越谷：カフェ */
+  --koshi-soft:#F6EEE7;
+  --sun:#FFC83D;
+  --display:"Dela Gothic One","Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
+  --body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP",sans-serif;
+  --r-lg:28px; --r-md:18px; --r-sm:12px;
+  --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.75;font-size:16px;font-feature-settings:"palt" 1;letter-spacing:.02em}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 40px,var(--wrap));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tel-num{font-feature-settings:"tnum" 1;letter-spacing:.04em}
+
+/* ───────── header ───────── */
+.topbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;flex-direction:column;line-height:1.25;text-decoration:none}
+.brand{gap:1px}
+.brand b{font-weight:900;font-size:17px;letter-spacing:.04em;line-height:1.3}
+.topbar .btn-mini{display:inline-flex;align-items:center;gap:6px;background:var(--crimson);color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer;white-space:nowrap}
+
+/* ───────── hero ───────── */
+.hero{position:relative;overflow:hidden;background:var(--crimson);color:#fff;padding:36px 0 0}
+.hero::before{content:"";position:absolute;inset:auto -20% -1px -20%;height:90px;background:var(--white);border-radius:50% 50% 0 0/100% 100% 0 0}
+.hero .wrap{position:relative;display:grid;gap:28px;align-items:center}
+.hero-tag{display:inline-flex;flex-wrap:wrap;gap:8px;margin:0}
+.hero-tag span{background:#fff;color:var(--crimson);font-weight:900;font-size:13px;padding:5px 12px;border-radius:999px}
+.hero-tag span.dark{background:var(--ink);color:#fff}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(34px,9.6vw,64px);line-height:1.22;letter-spacing:.01em;margin:16px 0 14px}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line > span{display:inline-block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .line:nth-child(2) > span{animation-delay:.12s}
+@keyframes rise{to{transform:none}}
+.hero-lead{font-size:15px;line-height:1.9;margin:0 0 4px;max-width:30em;opacity:0;animation:fade .8s .5s forwards}
+@keyframes fade{to{opacity:1}}
+
+/* 画像（hero.jpg があれば差し替え） */
+.hero-visual{justify-self:center;width:100%;display:grid;place-items:center}
+.hero-photo{display:none;margin:0;width:min(100%,520px);border-radius:var(--r-lg);overflow:hidden;box-shadow:0 18px 40px rgba(120,0,30,.28)}
+.hero-photo img{width:100%;height:auto}
+.hero-visual.has-img .hero-photo{display:block}
+.hero-visual.has-img .dial-box{display:none}
+/* 待ち時間ダイヤル */
+.dial-box{position:relative;justify-self:center;width:min(78vw,340px);aspect-ratio:1;margin-top:6px}
+.dial{width:100%;height:100%;overflow:visible}
+.dial .track{fill:none;stroke:rgba(255,255,255,.22);stroke-width:18}
+.dial .prog{fill:none;stroke:#fff;stroke-width:18;stroke-linecap:round;stroke-dasharray:851;stroke-dashoffset:851;transform:rotate(-90deg);transform-origin:160px 160px;animation:dial 12s linear infinite}
+@keyframes dial{0%{stroke-dashoffset:851}90%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+.dial .tick{stroke:rgba(255,255,255,.55);stroke-width:2;stroke-linecap:round}
+.dial-face{position:absolute;inset:16%;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;text-align:center;box-shadow:0 18px 40px rgba(120,0,30,.28)}
+.scene{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:6px;padding:14%;opacity:0;animation:scene 12s infinite}
+.scene:nth-child(2){animation-delay:4s}
+.scene:nth-child(3){animation-delay:8s}
+@keyframes scene{0%{opacity:0;transform:scale(.92)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:scale(1.04)}100%{opacity:0}}
+.scene svg{width:min(22vw,92px);height:min(22vw,92px);flex:none}
+.scene b{font-weight:900;font-size:clamp(13px,3.7vw,16px);line-height:1.4}
+.scene small{font-size:11px;color:var(--ink-2);line-height:1.3}
+.scene .store-chip{font-size:11px;font-weight:700;padding:2px 10px;border-radius:999px;color:#fff}
+.dial-pin{position:absolute;top:-4px;right:2%;background:var(--sun);color:var(--ink);font-weight:900;font-size:13px;line-height:1.3;padding:10px 12px;border-radius:50%;width:92px;height:92px;display:grid;place-items:center;text-align:center;transform:rotate(10deg);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+
+.offer{position:relative;z-index:1;background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:22px 20px 20px;box-shadow:0 24px 50px rgba(80,0,20,.18);margin-bottom:24px}
+.offer-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.offer-head p{margin:0;font-weight:900;font-size:15px}
+.offer-head .month{font-family:var(--display);color:var(--crimson);font-size:15px;border:2px solid var(--crimson);border-radius:999px;padding:2px 12px;white-space:nowrap}
+.perks{display:grid;gap:10px;margin:0 0 16px;padding:0;list-style:none}
+.perk{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px;background:var(--blush);border-radius:var(--r-md);padding:14px 16px}
+.perk .num{font-family:var(--display);font-size:clamp(30px,8.6vw,40px);line-height:1;color:var(--crimson)}
+.perk .num small{font-size:.48em;margin-left:2px}
+.perk p{margin:0;font-size:14px;line-height:1.5;font-weight:700}
+.perk p span{display:block;font-weight:500;font-size:12px;color:var(--ink-2)}
+.plus{display:block;text-align:center;font-family:var(--display);color:var(--crimson);font-size:20px;line-height:1;margin:-4px 0}
+.cta-row{display:grid;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:17px 22px;font-weight:900;font-size:17px;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--crimson);color:#fff;box-shadow:0 8px 0 var(--crimson-deep)}
+.btn-primary:active{box-shadow:0 3px 0 var(--crimson-deep);transform:translateY(5px)}
+.btn-ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn svg{width:20px;height:20px;flex:none}
+.offer-intro{margin:-4px 0 12px;font-weight:900;font-size:16px;line-height:1.5}
+.perk2{background:var(--blush);border-radius:var(--r-md);padding:14px 16px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.perk2 .pre{font-weight:700;font-size:14px;line-height:1.5}
+.perk2 .pre em{font-style:normal;font-weight:900;color:var(--crimson);font-size:1.15em;margin-left:4px}
+.perk2 .big{font-family:var(--body);font-weight:900;letter-spacing:-.01em;color:var(--crimson);font-size:clamp(38px,11vw,50px);line-height:1.1}
+.perk2 .big small{font-size:.55em}
+.offer .fine{font-size:11.5px;color:var(--ink-2);margin:12px 0 0;line-height:1.6}
+
+/* ───────── ticker ───────── */
+.ticker{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;padding:12px 0;font-weight:900;font-size:14px}
+.ticker-track{display:inline-flex;gap:36px;animation:marquee 26s linear infinite;padding-left:36px}
+.ticker-track span{display:inline-flex;align-items:center;gap:36px}
+.ticker-track span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--crimson)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ───────── sections ───────── */
+section{padding:72px 0}
+.sec-title{font-family:var(--display);font-weight:400;font-size:clamp(26px,6.6vw,40px);line-height:1.35;margin:0 0 12px;letter-spacing:.01em}
+.sec-lead{margin:0 0 32px;color:var(--ink-2);max-width:34em}
+.sec-lead.one-line{max-width:none}
+.sec-lead.one-line span{display:inline-block}
+@media (min-width:600px){.sec-lead.one-line{white-space:nowrap}}
+
+/* 待ち時間の過ごし方 */
+.ways{display:grid;gap:20px}
+.way{border-radius:var(--r-lg);padding:26px 22px 24px;position:relative;overflow:hidden}
+.way.kawa{background:var(--kawa-soft)}
+.way.koshi{background:var(--koshi-soft)}
+.way-store{display:inline-block;font-weight:900;font-size:clamp(18px,5vw,22px);color:#fff;padding:6px 18px;border-radius:999px;margin-bottom:14px;letter-spacing:.04em}
+.kawa .way-store{background:var(--kawa)}
+.koshi .way-store{background:var(--koshi)}
+.way h3{font-size:clamp(21px,5.6vw,26px);font-weight:900;line-height:1.45;margin:0 0 10px}
+.way p{margin:0 0 18px;font-size:15px}
+.way-art{width:min(60%,220px);margin:0 auto 18px}
+.way-gift{display:flex;flex-direction:column;align-items:center;text-align:center;background:#fff;border-radius:var(--r-md);padding:16px 14px 14px;font-weight:700;font-size:14px;line-height:1.5;border:3px solid currentColor}
+.kawa .way-gift{color:var(--kawa)}
+.koshi .way-gift{color:var(--koshi)}
+.way-gift .g-pre,.way-gift .g-post{color:var(--ink)}
+.way-gift .g-big{font-family:var(--body);font-weight:900;letter-spacing:-.01em;font-size:clamp(34px,10vw,44px);line-height:1.15;color:var(--crimson)}
+.way-gift .g-big small{font-size:.45em;margin-left:4px;color:var(--ink)}
+.way-gift .tag{flex:none;font-size:11px;font-weight:900;color:#fff;border-radius:8px;padding:4px 8px;line-height:1.3;text-align:center}
+.kawa .tag{background:var(--kawa)}
+.koshi .tag{background:var(--koshi)}
+.way-gift strong{font-size:17px}
+.steam path{stroke-dasharray:40;stroke-dashoffset:40;animation:steam 3s ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:.6s}
+.steam path:nth-child(3){animation-delay:1.2s}
+@keyframes steam{0%{stroke-dashoffset:40;opacity:0}30%{opacity:1}70%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:-40;opacity:0}}
+.doodle{stroke-dasharray:120;stroke-dashoffset:120;animation:draw 4s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:120}50%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+
+/* 予約がおすすめ */
+.why{background:var(--mist)}
+.compare{background:#fff;border-radius:var(--r-lg);padding:24px 20px;display:grid;gap:22px}
+.bar-row p{margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:14px}
+.bar-row p em{font-style:normal;font-size:12px;color:var(--ink-2);font-weight:500}
+.bar{height:22px;border-radius:999px;background:var(--mist);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;width:0;transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.bar.walkin i{background:repeating-linear-gradient(-45deg,#B9B4C0 0 8px,#CBC7D0 8px 16px)}
+.bar.rsv i{background:var(--crimson)}
+.compare.on .bar.walkin i{width:92%}
+.compare.on .bar.rsv i{width:34%}
+.why-points{display:grid;gap:12px;margin:22px 0 0;padding:0;list-style:none}
+.why-points li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;background:#fff;border-radius:var(--r-md);padding:16px}
+.why-points svg{width:36px;height:36px}
+.why-points b{display:block;font-size:15px;line-height:1.5}
+.why-points span{font-size:13.5px;color:var(--ink-2);line-height:1.65}
+.why .btn{margin-top:26px}
+.compare .note{font-size:11.5px;color:var(--ink-2);margin:0}
+
+/* 店舗情報 */
+.stores{display:grid;gap:22px}
+.store{border:2px solid var(--ink);border-radius:var(--r-lg);overflow:hidden;background:#fff}
+.store-head{padding:20px 20px 16px;color:#fff}
+.store.kawa .store-head{background:var(--kawa)}
+.store.koshi .store-head{background:var(--koshi)}
+.store-head h3{margin:0;font-size:26px;font-weight:900;line-height:1.35;letter-spacing:.04em}
+.store-perks{border:3px solid var(--crimson);border-radius:var(--r-md);overflow:hidden;margin-bottom:18px}
+.sp-title{margin:0;background:var(--crimson);color:#fff;font-weight:900;text-align:center;font-size:15px;padding:8px 10px}
+.store-perks ul{list-style:none;margin:0;padding:10px;display:grid;gap:8px}
+.store-perks li{background:var(--blush);border-radius:var(--r-sm);padding:10px 12px;display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.4}
+.sp-pre{font-weight:700;font-size:13.5px}
+.sp-big{font-family:var(--body);font-weight:900;letter-spacing:-.01em;color:var(--crimson);font-size:30px;line-height:1.15}
+.store-perks li.sp-store{color:#fff}
+.store.kawa li.sp-store{background:var(--kawa)}
+.store.koshi li.sp-store{background:var(--koshi)}
+.sp-store .sp-pre{font-size:15px;font-weight:900}
+.sp-lim{background:#fff;font-weight:900;font-size:12px;border-radius:6px;padding:1px 8px;margin-bottom:4px}
+.store.kawa .sp-lim{color:var(--kawa)}
+.store.koshi .sp-lim{color:var(--koshi)}
+.info a{color:var(--crimson-deep);font-weight:700}
+.store-body{padding:18px 20px 22px}
+.info{display:grid;grid-template-columns:5.5em 1fr;gap:8px 12px;margin:0 0 16px;font-size:14px;line-height:1.6}
+.info dt{font-weight:900;color:var(--ink-2)}
+.info dd{margin:0;font-weight:700}
+.info dd strong{font-weight:700}
+.store-gift-old{background:var(--blush);border-radius:var(--r-sm);padding:12px 14px;font-size:13.5px;line-height:1.6;margin-bottom:16px}
+.store-gift b{color:var(--crimson-deep)}
+.store-actions{display:grid;gap:10px}
+.store-actions .btn{font-size:16px;padding:15px 18px}
+.tel-btn{flex-direction:column;gap:0;line-height:1.3}
+.tel-btn .t1{display:flex;align-items:center;gap:8px}
+.tel-btn .t2{font-family:var(--display);font-size:22px;letter-spacing:.04em}
+.map-link{font-size:13px;font-weight:700;text-align:center;display:block;padding:4px;color:var(--ink-2)}
+
+/* 注意 */
+.notes{background:var(--mist);border-radius:var(--r-lg);padding:24px 22px}
+.notes h2{font-size:18px;font-weight:900;margin:0 0 10px}
+.notes ul{margin:0;padding:0;list-style:none;font-size:14px;color:var(--ink-2)}
+.notes li{padding-left:1em;text-indent:-1em}
+.notes li::before{content:"※"}
+.notes li+li{margin-top:6px}
+
+footer{padding:36px 0 120px;text-align:center;font-size:12px;color:var(--ink-2);border-top:1px solid var(--line)}
+
+/* 追従CTA */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(to top,rgba(255,255,255,1) 60%,rgba(255,255,255,0));transform:translateY(110%);transition:transform .35s}
+.dock.show{transform:none}
+.dock .btn{width:min(100%,520px);margin-inline:auto}
+
+/* ───────── reveal ───────── */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ───────── 予約画面 ───────── */
+#reserve{display:none;min-height:100vh;background:var(--mist)}
+body.mode-reserve #lp, body.mode-reserve .dock, body.mode-reserve .topbar{display:none}
+body.mode-reserve #reserve{display:block}
+.rsv-bar{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.rsv-bar-in{width:min(100% - 24px,640px);margin-inline:auto;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;height:56px}
+.icon-btn{width:44px;height:44px;border:0;background:transparent;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.icon-btn:hover{background:var(--mist)}
+.icon-btn svg{width:22px;height:22px}
+.rsv-bar h1{margin:0;text-align:center;font-size:16px;font-weight:900}
+.progress{height:4px;background:var(--line)}
+.progress i{display:block;height:100%;background:var(--crimson);width:0;transition:width .4s}
+.rsv-main{width:min(100% - 32px,640px);margin-inline:auto;padding:24px 0 140px}
+.step{display:none}
+.step.active{display:block;animation:stepIn .45s cubic-bezier(.2,.8,.2,1)}
+.step.back.active{animation-name:stepBack}
+@keyframes stepIn{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@keyframes stepBack{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+.step-count{font-size:13px;font-weight:700;color:var(--crimson);margin:0 0 4px}
+.step h2{font-size:22px;font-weight:900;line-height:1.45;margin:0 0 6px}
+.step .hint{font-size:13.5px;color:var(--ink-2);margin:0 0 20px}
+
+.pick-store{display:grid;gap:14px}
+.sc{display:block;width:100%;text-align:left;border:2px solid transparent;background:#fff;border-radius:var(--r-md);padding:0;cursor:pointer;overflow:hidden;box-shadow:0 1px 0 var(--line);transition:border-color .15s,transform .15s}
+.sc:hover{transform:translateY(-2px)}
+.sc[aria-pressed="true"]{border-color:var(--crimson)}
+.sc-head{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;color:#fff}
+.sc.kawa .sc-head{background:var(--kawa)}
+.sc.koshi .sc-head{background:var(--koshi)}
+.sc-head b{font-size:18px;font-weight:900}
+.sc-check{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.8);display:grid;place-items:center}
+.sc[aria-pressed="true"] .sc-check{background:#fff}
+.sc[aria-pressed="true"] .sc-check::after{content:"";width:10px;height:6px;border-left:3px solid var(--crimson);border-bottom:3px solid var(--crimson);transform:rotate(-45deg) translate(1px,-1px)}
+.sc-body{padding:14px 16px 16px;font-size:13.5px;line-height:1.65}
+.sc-body dl{display:grid;grid-template-columns:5em 1fr;gap:2px 10px;margin:0 0 12px}
+.sc-body dt{color:var(--ink-2);font-weight:700}
+.sc-body dd{margin:0}
+.sc-camp{background:var(--blush);border-radius:var(--r-sm);padding:10px 12px}
+.sc-camp p{margin:0 0 4px;font-weight:900;color:var(--crimson-deep);font-size:13px}
+.sc-camp ul{margin:0;padding-left:1.1em}
+.sc-camp li b{color:var(--ink)}
+
+.cal{background:#fff;border-radius:var(--r-md);padding:16px 14px 14px}
+.cal-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:10px;padding:0 4px}
+.cal-head b{font-size:18px;font-weight:900}
+.cal-head small{font-size:12px;color:var(--ink-2)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cal-dow{font-size:12px;font-weight:700;color:var(--ink-2);padding:4px 0}
+.cal-dow.sun{color:#D22}
+.cal-dow.sat{color:#2462C9}
+.day{aspect-ratio:1;border:0;border-radius:12px;background:var(--blush);font-weight:900;font-size:15px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;transition:background .15s,color .15s}
+.day small{font-size:9.5px;font-weight:700;margin-top:2px;color:var(--ink-2)}
+.day:hover:not(:disabled){background:var(--crimson-soft)}
+.day[aria-pressed="true"]{background:var(--crimson);color:#fff}
+.day[aria-pressed="true"] small{color:#fff}
+.day:disabled{background:#EEEDF0;color:#B3AFB8;cursor:not-allowed}
+.day:disabled small{color:#B3AFB8}
+.day.blank{visibility:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink-2);margin:12px 4px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:4px}
+
+.times{margin-top:18px;background:#fff;border-radius:var(--r-md);padding:16px 14px}
+.times h3{margin:0 0 4px;font-size:16px;font-weight:900}
+.times .hint{margin-bottom:12px}
+.slot-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slot{border:2px solid var(--line);background:#fff;border-radius:12px;padding:8px 0 6px;font-weight:900;font-size:15px;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.2}
+.slot small{font-size:10.5px;font-weight:700;margin-top:3px}
+.slot .ok{color:var(--kawa)}
+.slot .few{color:#C77700}
+.slot .full{color:#9A96A0}
+.slot.is-full{background:#F3F2F5;color:#9A96A0;border-style:dashed}
+.slot[aria-pressed="true"]{border-color:var(--crimson);background:var(--crimson);color:#fff}
+.slot[aria-pressed="true"] small{color:#fff}
+.slot:disabled{opacity:.35;cursor:not-allowed}
+.full-note{display:none;margin-top:14px;border-radius:var(--r-sm);background:#FFF7E6;border:1px solid #F2D49B;padding:14px;font-size:14px;line-height:1.7}
+.full-note.show{display:block;animation:stepIn .35s}
+.full-note b{display:block;margin-bottom:4px}
+.full-note .btn{margin-top:10px;font-size:15px;padding:12px 16px}
+
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{border:2px solid transparent;background:#fff;border-radius:var(--r-md);padding:18px 6px 14px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:900;font-size:15px;transition:border-color .15s,transform .15s}
+.tile svg{width:46px;height:46px}
+.tile:hover{transform:translateY(-2px)}
+.tile[aria-pressed="true"]{border-color:var(--crimson);background:var(--blush)}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.sym-head{margin:18px 0 8px;font-weight:900;font-size:16px}
+#pickSymptom .sym-head:first-child{margin-top:0}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:10px 14px;font-weight:700;font-size:14px;cursor:pointer;line-height:1.4;text-align:left}
+.chip[aria-pressed="true"]{border-color:var(--crimson);background:var(--crimson);color:#fff}
+.chip[aria-pressed="true"]::before{content:"✓ "}
+
+.list-opts{display:grid;gap:8px;margin-top:18px}
+.opt{border:2px solid transparent;background:#fff;border-radius:var(--r-sm);padding:16px 18px;font-weight:900;font-size:16px;cursor:pointer;text-align:left;display:flex;justify-content:space-between;align-items:center}
+.opt::after{content:"";width:20px;height:20px;border-radius:50%;border:2px solid var(--line)}
+.opt[aria-pressed="true"]{border-color:var(--crimson)}
+.opt[aria-pressed="true"]::after{border:6px solid var(--crimson)}
+
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:900;font-size:15px;margin-bottom:6px}
+.field label .req{font-size:11px;color:#fff;background:var(--crimson);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.field label .opt-l{font-size:11px;color:var(--ink-2);background:var(--line);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.field input,.field textarea{width:100%;border:2px solid var(--line);border-radius:var(--r-sm);padding:14px;font:inherit;font-size:16px;background:#fff}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--crimson)}
+.field .err{display:none;color:#C0123A;font-size:13px;margin-top:6px;font-weight:700}
+.field.invalid input{border-color:#C0123A}
+.field.invalid .err{display:block}
+.callout{display:grid;grid-template-columns:28px 1fr;gap:10px;background:#fff;border-left:4px solid var(--crimson);border-radius:var(--r-sm);padding:14px;font-size:14px;line-height:1.7;margin-bottom:20px}
+.callout svg{width:28px;height:28px}
+
+.summary{background:#fff;border-radius:var(--r-md);padding:6px 16px;margin-bottom:18px}
+.summary dl{margin:0}
+.summary div{display:grid;grid-template-columns:6.5em 1fr auto;gap:8px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;align-items:start}
+.summary div:last-child{border-bottom:0}
+.summary dt{color:var(--ink-2);font-weight:700}
+.summary dd{margin:0;font-weight:700}
+.summary .edit{border:0;background:none;color:var(--crimson);font-weight:700;font-size:13px;cursor:pointer;padding:0 0 0 6px;text-decoration:underline}
+.privacy{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:16px 16px 6px;font-size:13px;line-height:1.8;color:var(--ink-2);height:240px;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;margin-bottom:6px}
+.privacy h3{font-size:15px;color:var(--ink);margin:0 0 8px}
+.privacy h4{font-size:13.5px;color:var(--ink);margin:14px 0 4px}
+.privacy p{margin:0 0 8px}
+.scroll-hint{font-size:12px;color:var(--ink-2);margin:0 0 14px;text-align:right}
+.agree{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:var(--r-md);padding:16px;font-weight:900;cursor:pointer}
+.agree input{width:24px;height:24px;accent-color:var(--crimson);flex:none}
+.agree.checked{border-color:var(--crimson)}
+
+.rsv-foot{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+.rsv-foot-in{width:min(100%,640px);margin-inline:auto;display:grid;gap:6px}
+.rsv-foot .btn{width:100%}
+.btn:disabled{background:#D9D6DD;color:#fff;box-shadow:none;cursor:not-allowed;transform:none}
+.rsv-foot .pick{font-size:12.5px;color:var(--ink-2);text-align:center;min-height:1.2em;margin:0}
+.form-err{display:none;background:#FDEBEF;color:#B0102F;border-radius:var(--r-sm);padding:12px 14px;font-size:14px;font-weight:700;margin-top:14px}
+.form-err.show{display:block}
+
+.done{text-align:center;padding-top:12px}
+.done-mark{width:86px;height:86px;margin:0 auto 14px}
+.done-mark circle{fill:var(--crimson)}
+.done-mark path{fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;animation:check .6s .25s forwards}
+@keyframes check{to{stroke-dashoffset:0}}
+.done h2{font-size:24px}
+.ticket{background:#fff;border-radius:var(--r-lg);text-align:left;margin:22px 0 16px;overflow:hidden;box-shadow:0 10px 30px rgba(29,27,34,.08)}
+.ticket-top{background:var(--crimson);color:#fff;padding:18px 20px}
+.ticket-top small{display:block;font-size:12px;opacity:.9}
+.ticket-top b{font-family:var(--display);font-weight:400;font-size:26px;line-height:1.35;display:block}
+.ticket-mid{padding:16px 20px 18px;display:grid;gap:10px}
+.ticket-mid div{display:grid;grid-template-columns:6em 1fr;gap:8px;font-size:14px}
+.ticket-mid dt{color:var(--ink-2);font-weight:700}
+.ticket-mid dd{margin:0;font-weight:900}
+.ticket-bot{padding:16px 20px 20px;font-size:13px;color:var(--ink-2)}
+.ticket-bot .camp{background:var(--blush);color:var(--ink);border-radius:var(--r-sm);padding:12px 14px;margin-bottom:12px;line-height:1.7}
+.ticket-bot .camp b{color:var(--crimson-deep)}
+.gift{position:relative;margin:4px 0 18px;text-align:left;background:#fff;border:3px solid var(--crimson);border-radius:var(--r-lg);overflow:hidden;box-shadow:0 12px 30px rgba(227,36,90,.18)}
+.gift-head{background:var(--crimson);color:#fff;padding:14px 18px 12px;text-align:center}
+.gift-head small{display:inline-block;background:#fff;color:var(--crimson);font-weight:900;font-size:12px;border-radius:999px;padding:2px 12px;margin-bottom:6px}
+.gift-head b{display:block;font-family:var(--display);font-weight:400;font-size:22px;line-height:1.35}
+.gift-list{list-style:none;margin:0;padding:14px 14px 4px;display:grid;gap:10px}
+.gift-item{display:grid;grid-template-columns:7.2em 1fr;align-items:center;gap:12px;background:var(--blush);border-radius:var(--r-md);padding:14px 14px}
+.gift-item .big{font-family:var(--body);font-weight:900;letter-spacing:-.01em;color:var(--crimson);font-size:30px;line-height:1.05;text-align:center}
+.gift-item .big small{font-size:.5em;display:block;margin-top:2px}
+.gift-item p{margin:0;font-weight:900;font-size:15px;line-height:1.45;color:var(--ink)}
+.gift-item p span{display:block;font-size:12px;font-weight:500;color:var(--ink-2);margin-top:2px}
+.gift-item.gift-store{color:#fff}
+.gift-item.gift-store.kawa{background:var(--kawa)}
+.gift-item.gift-store.koshi{background:var(--koshi)}
+.gift-item.gift-store .big{color:#fff}
+.gift-item.gift-store p,.gift-item.gift-store p span{color:#fff}
+.gift-item.gift-store .lim{display:table;background:#fff;font-size:11px;font-weight:900;border-radius:6px;padding:1px 7px;margin-bottom:4px}
+.gift-item.gift-store.kawa .lim{color:var(--kawa)}
+.gift-item.gift-store.koshi .lim{color:var(--koshi)}
+.gift-cut{position:relative;border-top:2px dashed var(--crimson-soft);margin:14px 0 0}
+.gift-cut::before,.gift-cut::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--mist);border:3px solid var(--crimson)}
+.gift-cut::before{left:-15px}.gift-cut::after{right:-15px}
+.gift-foot{padding:14px 18px 16px;font-size:13px;font-weight:700;text-align:center;color:var(--ink)}
+.gift-foot em{font-style:normal;color:var(--crimson-deep)}
+.ticket-id{font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:.08em;color:var(--crimson)}
+.welcome{font-size:18px;font-weight:900;margin:22px 0 8px}
+.demo-flag{position:fixed;top:64px;left:50%;transform:translateX(-50%);z-index:60;background:var(--sun);color:var(--ink);font-size:10px;font-weight:900;padding:2px 10px;border-radius:999px;opacity:.9;pointer-events:none}
+.spinner{width:20px;height:20px;border:3px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ───────── desktop ───────── */
+@media (min-width:880px){
+  .hero{padding-top:56px}
+  .hero .wrap{grid-template-columns:1.05fr .95fr;column-gap:56px}
+  .hero-copy{grid-column:1}
+  .hero-visual{grid-column:2;grid-row:1 / span 2}
+  .dial-box{width:400px}
+  .offer{grid-column:1;max-width:560px}
+  .cta-row{grid-template-columns:1.3fr 1fr}
+  .ways,.stores{grid-template-columns:1fr 1fr}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .why-points{margin-top:0}
+  .dock{display:none}
+  footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .scene{opacity:0}.scene:first-child{opacity:1;animation:none}
+  .ticker-track{animation:none}
+  .rv{opacity:1;transform:none}
+  .hero h1 .line > span{transform:none}
+  .hero-lead{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG部品 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 10h16M8 3v4M16 3v4"/><circle cx="9" cy="15" r="1.3" fill="currentColor"/><circle cx="15" cy="15" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-info" viewBox="0 0 28 28"><circle cx="14" cy="14" r="13" fill="#E3245A"/><path d="M14 8v.1M14 12v8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-iphone" viewBox="0 0 48 48"><rect x="13" y="4" width="22" height="40" rx="5" fill="#1D1B22"/><rect x="15.5" y="7" width="17" height="33" rx="3" fill="#F9C9D6"/><rect x="20" y="8.5" width="8" height="2.4" rx="1.2" fill="#1D1B22"/></symbol>
+    <symbol id="i-android" viewBox="0 0 48 48"><rect x="12" y="4" width="24" height="40" rx="4" fill="#1E8A7A"/><rect x="14.5" y="7" width="19" height="33" rx="2" fill="#E3F4F1"/><circle cx="24" cy="9.5" r="1.3" fill="#1E8A7A"/></symbol>
+    <symbol id="i-game" viewBox="0 0 48 48"><rect x="4" y="13" width="40" height="22" rx="7" fill="#1D1B22"/><rect x="14" y="16" width="20" height="16" rx="2" fill="#FFF1F5"/><circle cx="9.5" cy="21" r="2.4" fill="#E3245A"/><circle cx="38.5" cy="27" r="2.4" fill="#3A7BD5"/><rect x="7" y="27" width="5" height="1.8" rx=".9" fill="#fff"/><rect x="8.6" y="25.4" width="1.8" height="5" rx=".9" fill="#fff"/></symbol>
+    <symbol id="art-phone" viewBox="0 0 120 120"><rect x="34" y="10" width="52" height="100" rx="12" fill="#1D1B22"/><rect x="40" y="18" width="40" height="84" rx="7" fill="#F9C9D6"/><path d="M52 34l10 14-6 8 12 16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g transform="rotate(35 92 30)"><rect x="86" y="10" width="12" height="40" rx="6" fill="#FFC83D"/><circle cx="92" cy="14" r="9" fill="none" stroke="#FFC83D" stroke-width="6"/></g></symbol>
+    <symbol id="art-tote" viewBox="0 0 120 120"><path d="M42 36c0-14 8-22 18-22s18 8 18 22" fill="none" stroke="#1D1B22" stroke-width="5" stroke-linecap="round"/><path d="M24 38h72l-6 70H30z" fill="#FFF8EC" stroke="#1D1B22" stroke-width="4" stroke-linejoin="round"/><path class="doodle" d="M40 66c6-10 14-10 18 0s12 10 18 0" fill="none" stroke="#E3245A" stroke-width="5" stroke-linecap="round"/><path class="doodle" d="M50 88l6 6 14-14" fill="none" stroke="#1E8A7A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:.5s"/><circle cx="78" cy="56" r="5" fill="#FFC83D"/><rect x="88" y="62" width="8" height="30" rx="2" transform="rotate(25 92 77)" fill="#3A7BD5"/></symbol>
+    <symbol id="art-cafe" viewBox="0 0 120 120"><g class="steam" fill="none" stroke="#8A5A3B" stroke-width="4" stroke-linecap="round"><path d="M44 40c-6-6 6-10 0-18"/><path d="M58 40c-6-6 6-10 0-18"/><path d="M72 40c-6-6 6-10 0-18"/></g><path d="M28 48h60v22a26 26 0 0 1-26 26h-8a26 26 0 0 1-26-26z" fill="#fff" stroke="#1D1B22" stroke-width="4"/><path d="M88 54h6a10 10 0 0 1 0 20h-8" fill="none" stroke="#1D1B22" stroke-width="4"/><ellipse cx="58" cy="102" rx="40" ry="7" fill="#F6EEE7" stroke="#1D1B22" stroke-width="4"/><path d="M36 58h44" stroke="#8A5A3B" stroke-width="6" stroke-linecap="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#FFF1F5"/><circle cx="18" cy="18" r="11" fill="none" stroke="#E3245A" stroke-width="3"/><path d="M18 12v6l4 3" stroke="#E3245A" stroke-width="3" stroke-linecap="round" fill="none"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#FFF1F5"/><path d="M9 12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-7l-5 4v-4a3 3 0 0 1-3-3z" fill="#E3245A"/></symbol>
+    <symbol id="i-parts" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#FFF1F5"/><rect x="11" y="10" width="14" height="16" rx="3" fill="none" stroke="#E3245A" stroke-width="3"/><path d="M15 16h6M15 20h4" stroke="#E3245A" stroke-width="2.5" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ================= LP ================= -->
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>テルル東川口店</b><b>テルル新越谷店</b></a>
+    <a class="btn-mini" href="#reserve" data-reserve><svg width="16" height="16"><use href="#i-cal"/></svg>予約する</a>
+  </div>
+</header>
+
+<main id="lp">
+  <section class="hero" id="top" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="hero-tag"><span>12月限定</span><span class="dark">スマホ・タブレット・ゲーム機の修理</span></p>
+        <h1><span class="line"><span>修理の待ち時間が、</span></span><span class="line"><span>たのしい時間に。</span></span></h1>
+        <p class="hero-lead">12月の修理は1,000円割引に、ガラスコーティングの無料施工つき。待っているあいだは、東川口店なら親子でトートバッグにお絵描き、新越谷店なら併設カフェでひと休みできます。</p>
+      </div>
+
+      <div class="hero-visual" id="heroVisual">
+      <figure class="hero-photo"><img src="hero.jpg" alt="テルル東川口店・テルル新越谷店の修理キャンペーン" onload="document.getElementById('heroVisual').classList.add('has-img')"></figure>
+      <div class="dial-box" aria-hidden="true">
+        <svg class="dial" viewBox="0 0 320 320">
+          <circle class="track" cx="160" cy="160" r="135.5"/>
+          <circle class="prog" cx="160" cy="160" r="135.5"/>
+          <g id="ticks"></g>
+        </svg>
+        <div class="dial-face">
+          <div class="scene"><svg viewBox="0 0 120 120"><use href="#art-phone"/></svg><b>修理中も</b><small>スマホ・タブレット・ゲーム機</small></div>
+          <div class="scene"><span class="store-chip" style="background:var(--kawa)">東川口店</span><svg viewBox="0 0 120 120"><use href="#art-tote"/></svg><b>親子でトートに<br>お絵描き</b></div>
+          <div class="scene"><span class="store-chip" style="background:var(--koshi)">新越谷店</span><svg viewBox="0 0 120 120"><use href="#art-cafe"/></svg><b>カフェで<br>ひと休み</b></div>
+        </div>
+        <div class="dial-pin">待ち時間も<br>おたのしみ</div>
+      </div>
+      </div>
+
+      <div class="offer">
+        <div class="offer-head"><p>2店舗共通の修理特典</p></div>
+        <p class="offer-intro">12月中に該当店舗で修理をしていただくと・・・</p>
+        <ul class="perks">
+          <li class="perk2"><span class="pre">修理総額から<em>なんと</em></span><span class="big">1,000<small>円</small>割引</span></li>
+          <li class="plus" aria-hidden="true">＋</li>
+          <li class="perk2"><span class="pre">4,000円相当のガラスコーティング</span><span class="big">無料</span></li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#reserve" data-reserve><svg><use href="#i-cal"/></svg>来店を予約する</a>
+          <a class="btn btn-ghost" href="#stores"><svg><use href="#i-tel"/></svg>電話で相談する</a>
+        </div>
+        <p class="fine">※本キャンペーンは、本予約フォームからのご予約、またはお電話でのご相談のうえ、テルル東川口店・テルル新越谷店のいずれかで、12月中に修理のお申し込み手続きをされた方が対象です。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ways">
+    <div class="wrap">
+      <h2 class="sec-title rv">さらに・・<br>各店舗限定の特典も！</h2>
+      <p class="sec-lead rv">「待ち時間が退屈」「子どもがぐずらないか心配」。そんなときのために、店舗ごとに楽しめる過ごし方と特典を用意しました。</p>
+      <div class="ways">
+        <article class="way kawa rv">
+          <span class="way-store">テルル東川口店限定</span>
+          <svg class="way-art" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-tote"/></svg>
+          <h3>親子でオリジナルの<br>お絵描きトートバッグ作り</h3>
+          <p>真っ白なトートバッグに好きな絵を描いて、世界にひとつのバッグに。修理が終わるころには、おみやげができあがります。</p>
+          <div class="way-gift"><span class="g-pre">お絵描きトートバッグのワークショップを</span><span class="g-big">無料<small>で体験</small></span></div>
+        </article>
+        <article class="way koshi rv">
+          <span class="way-store">テルル新越谷店限定</span>
+          <svg class="way-art" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-cafe"/></svg>
+          <h3>併設のおしゃれなカフェで<br>ドリンクやケーキを</h3>
+          <p>修理を預けたら、となりのカフェでゆっくり。ドリンクやケーキを楽しんでいるうちに、お迎えの時間です。</p>
+          <div class="way-gift"><span class="g-pre">併設カフェで使える</span><span class="g-big">100円引き<small>クーポン</small></span><span class="g-post">をお渡しします</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stores">
+    <div class="wrap">
+      <h2 class="sec-title rv">店舗情報</h2>
+      <p class="sec-lead rv one-line"><span>ご不安な点・ご不明点がございましたら、</span><span>お電話でお気軽にご相談ください。</span></p>
+      <div class="stores" id="storeCards"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="notes rv">
+        <h2>ご利用前にご確認ください</h2>
+        <ul>
+          <li>本キャンペーンは、本予約フォームからのご予約、またはお電話でのご相談のうえ、テルル東川口店・テルル新越谷店のいずれかで、12月中に修理のお申し込み手続きをされた方が対象です。</li>
+          <li>機種や症状によっては、郵送での対応となる場合や、当日中に修理が完了しない場合がございます。対応方法や修理にかかる日数については、受付時に店舗スタッフよりご案内いたします。</li>
+          <li>12月中に修理のお申し込み手続きをされていれば、修理の完了が翌月以降となる場合も、本キャンペーンの対象となります。</li>
+          <li>修理にかかる時間は、機種や修理内容などによって異なります。</li>
+          <li>ご不安な点は、来店前にお電話でお気軽にご相談ください。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>テルル東川口店／テルル新越谷店</p>
+  </footer>
+</main>
+
+<div class="dock" id="dock"><a class="btn btn-primary" href="#reserve" data-reserve><svg><use href="#i-cal"/></svg>来店を予約する（約1分）</a></div>
+
+<!-- ================= 予約画面 ================= -->
+<div id="reserve" aria-live="polite">
+  <div class="rsv-bar">
+    <div class="rsv-bar-in">
+      <button class="icon-btn" id="rsvBack" aria-label="前の画面に戻る"><svg><use href="#i-back"/></svg></button>
+      <h1 id="rsvTitle">来店予約</h1>
+      <button class="icon-btn" id="rsvClose" aria-label="予約を中断してトップに戻る"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="progress"><i id="progress"></i></div>
+  </div>
+
+  <div class="rsv-main">
+    <!-- 1 店舗 -->
+    <div class="step" data-step="store">
+      <p class="step-count">ステップ 1 / 7</p>
+      <h2>ご来店の店舗を選んでください</h2>
+      <p class="hint">どちらの店舗でも、12月限定の修理特典を受けられます。</p>
+      <div class="pick-store" id="pickStore"></div>
+    </div>
+
+    <!-- 2 日時 -->
+    <div class="step" data-step="datetime">
+      <p class="step-count">ステップ 2 / 7</p>
+      <h2>ご来店の日時を選んでください</h2>
+      <p class="hint" id="dtHint"></p>
+      <div class="cal">
+        <div class="cal-head"><b>2026年12月</b><small id="calStore"></small></div>
+        <div class="cal-grid" id="calGrid"></div>
+        <div class="legend"><span><i style="background:var(--blush)"></i>予約できる日</span><span><i style="background:#EEEDF0"></i>予約できない日</span></div>
+      </div>
+      <div class="times" id="timesBox" hidden>
+        <h3 id="timesTitle"></h3>
+        <p class="hint">◎ 空きあり　△ 残りわずか　× 空きなし</p>
+        <div class="slot-grid" id="slotGrid"></div>
+        <div class="full-note" id="fullNote" role="alert">
+          <b id="fullNoteTitle"></b>
+          この時間帯は、ほかのお客様のご予約で埋まっています。お手数ですが別の日時をお選びいただくか、店舗へお電話でご相談ください。
+          <a class="btn btn-ink" id="fullNoteTel" href="#"><svg><use href="#i-tel"/></svg><span></span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 機種 -->
+    <div class="step" data-step="device">
+      <p class="step-count">ステップ 3 / 7</p>
+      <h2>修理する機種を選んでください</h2>
+      <p class="hint">複数選択できます。</p>
+      <div class="tiles" id="pickDevice"></div>
+    </div>
+
+    <!-- 4 症状 -->
+    <div class="step" data-step="symptom">
+      <p class="step-count">ステップ 4 / 7</p>
+      <h2>どんな症状ですか？</h2>
+      <p class="hint">あてはまるものをすべてお選びください（複数選択できます）。</p>
+      <div id="pickSymptom"></div>
+      <div class="field" style="margin-top:22px">
+        <label for="memo">機種名や気になること<span class="opt-l">任意</span></label>
+        <textarea id="memo" rows="3" maxlength="300" placeholder="例）iPhone 13。昨日落として画面にヒビが入りました"></textarea>
+      </div>
+    </div>
+
+    <!-- 5 利用年数 -->
+    <div class="step" data-step="years">
+      <p class="step-count">ステップ 5 / 7</p>
+      <h2>その機種を使っている期間は？</h2>
+      <div class="list-opts" id="pickYears"></div>
+    </div>
+
+    <!-- 6 お名前・電話 -->
+    <div class="step" data-step="contact">
+      <p class="step-count">ステップ 6 / 7</p>
+      <h2>お名前と電話番号を入力してください</h2>
+      <p class="hint">&nbsp;</p>
+      <div class="callout"><svg><use href="#i-info"/></svg><div>症状の確認などのため、ご来店前に店舗スタッフからお電話することがあります。</div></div>
+      <div class="field" id="fName">
+        <label for="name">お名前<span class="req">必須</span></label>
+        <input id="name" type="text" autocomplete="name" placeholder="例）山田 花子" maxlength="40">
+        <p class="err">お名前を入力してください。</p>
+      </div>
+      <div class="field" id="fTel">
+        <label for="tel">電話番号<span class="req">必須</span></label>
+        <input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）090-1234-5678" maxlength="15">
+        <p class="err">電話番号は数字10〜11桁で入力してください。</p>
+      </div>
+    </div>
+
+    <!-- 7 確認・同意 -->
+    <div class="step" data-step="confirm">
+      <p class="step-count">ステップ 7 / 7</p>
+      <h2>内容を確認して予約を確定してください</h2>
+      <p class="hint">変更したい項目は「変更」から修正できます。</p>
+      <div class="summary"><dl id="summary"></dl></div>
+      <div class="privacy" tabindex="0" role="region" aria-label="個人情報の取り扱いについて">
+        <h3>個人情報の取り扱いについて</h3>
+        <p>本フォームにご入力いただいた個人情報は、ご予約先店舗の運営会社である株式会社CSリレーションズ（以下「当社」）が責任をもって管理し、以下のとおり取り扱います。</p>
+        <h4>1．利用目的</h4>
+        <p>修理の予約受付・管理、予約内容の確認、予約日時の調整・変更・キャンセル対応、およびこれらに必要なご連絡のためにのみ利用します。広告配信や営業案内など、修理予約以外の目的には利用しません。</p>
+        <h4>2．個人情報を取り扱う者</h4>
+        <p>当社の予約業務に関わる担当者（ご予約先店舗の担当者を含みます。）および当社が予約受付・管理業務を委託する事業者が、上記目的の達成に必要な範囲で取り扱います。当社は、委託先に対して目的外利用を認めず、必要かつ適切な監督を行います。</p>
+        <h4>3．第三者への提供</h4>
+        <p>上記の業務委託に伴う場合および法令で認められる場合を除き、取得した個人情報を第三者に提供することはありません。</p>
+        <h4>4．管理・保管</h4>
+        <p>個人情報の漏えい、紛失等を防ぐために必要な安全管理措置を講じます。また、上記目的のために保管する必要がなくなった個人情報は、法令により保存が必要な場合を除き、適切に削除・廃棄します。</p>
+      </div>
+      <p class="scroll-hint">枠内をスクロールして全文をご確認ください。</p>
+      <label class="agree" id="agreeBox"><input type="checkbox" id="agree">個人情報の取り扱いに同意する</label>
+      <div class="form-err" id="submitErr" role="alert"></div>
+    </div>
+
+    <!-- 完了 -->
+    <div class="step" data-step="done">
+      <div class="done">
+        <svg class="done-mark" viewBox="0 0 86 86" aria-hidden="true"><circle cx="43" cy="43" r="43"/><path d="M26 44l12 12 22-24"/></svg>
+        <h2>ご予約が完了しました</h2>
+        <div class="ticket" id="ticket"></div>
+        <div class="gift" id="gift"></div>
+        <p class="welcome">ご来店をお待ちしております。</p>
+        <p class="hint">この画面をスクリーンショットで保存しておくと便利です。<br>変更・キャンセルは店舗へお電話ください。</p>
+        <a class="btn btn-ghost" href="#top" id="backTop" style="margin-top:18px">トップページに戻る</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="rsv-foot" id="rsvFoot">
+    <div class="rsv-foot-in">
+      <p class="pick" id="footPick"></p>
+      <button class="btn btn-primary" id="nextBtn" disabled>次へ進む</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   設定（ここを編集）
+   ========================================================= */
+const CONFIG = {
+  // Google Apps Script のウェブアプリURL。空のままだとデモモード（この端末内だけに保存）で動きます。
+  GAS_URL: "",
+  YEAR: 2026,
+  MONTH: 12,            // 1〜12
+  START_DAY: 7,         // この日より前は予約不可（広告配信開始日）
+  CAPACITY: 2,          // 同一日時に受け付ける組数
+  SLOT_MINUTES: 30,     // 予約枠の間隔（分）
+  STORES: {
+    higashikawaguchi: {
+      name: "テルル東川口店",
+      fullName: "テルル東川口店",
+      cls: "kawa",
+      tel: "048-291-1323",
+      address: "埼玉県川口市戸塚2-27-6",
+      hp: "https://smahospital.jp/shop/higashikawaguchi/",
+      access: "JR武蔵野線「東川口」駅から徒歩",
+      map: "https://goo.gl/maps/uqbNZxHNtWNgjrTcA",
+      open: "10:00", close: "18:00",
+      holidayText: "水曜日",
+      closedWeekdays: [3],          // 0=日 … 3=水
+      closedDays: [30, 31],
+      gift: "オリジナルお絵描きトートバッグのワークショップ無料",
+      giftShort: "お絵描きトートバッグ作り（ワークショップ無料）",
+      giftBig: "無料", giftTitle: "お絵描きトートバッグ<br>ワークショップ", giftSub: "親子でオリジナルのトートバッグ作り",
+      giftCard: "お絵描きトートバッグの<br>ワークショップ無料",
+      idPrefix: "H"
+    },
+    shinkoshigaya: {
+      name: "テルル新越谷店",
+      fullName: "テルル新越谷店",
+      cls: "koshi",
+      tel: "048-972-6133",
+      address: "埼玉県越谷市南越谷1-12-11 イーストサンビル2",
+      hp: "https://smahospital.jp/shop/shinkoshigaya/",
+      access: "東武スカイツリーライン「新越谷」駅・JR武蔵野線「南越谷」駅から徒歩約2分",
+      map: "https://goo.gl/maps/J89gES6bFKr9nTHf9",
+      open: "10:00", close: "17:00",
+      holidayText: "なし",
+      closedWeekdays: [],
+      closedDays: [31],
+      gift: "併設カフェで使える100円引きクーポン",
+      giftShort: "併設カフェ100円引きクーポン",
+      giftBig: "100<small>円引き</small>", giftTitle: "併設カフェで使える<br>クーポン", giftSub: "ドリンクやケーキに使えます",
+      giftCard: "併設カフェで使える<br>100円引きクーポン",
+      idPrefix: "S"
+    }
+  },
+  DEVICES: [
+    { id: "iPhone", label: "iPhone", icon: "i-iphone" },
+    { id: "Android", label: "Android", icon: "i-android" },
+    { id: "ゲーム機", label: "ゲーム機", icon: "i-game" }
+  ],
+  SYMPTOMS: {
+    "iPhone": ["画面が割れた・ヒビが入った","画面が映らない・線や色ムラが出る","タッチが効かない・勝手に動く","バッテリーの減りが早い","バッテリーが膨らんでいる","充電できない・充電口の接触が悪い","カメラが映らない・ピントが合わない","カメラのレンズが割れた","背面ガラスが割れた","水に濡れた・水没した","電源が入らない・再起動をくり返す","音が出ない・通話の声が聞こえない","ボタンが効かない（電源・音量）","Face ID・Touch IDが使えない","その他・お店で相談したい"],
+    "Android": ["画面が割れた・ヒビが入った","画面が映らない・線や色ムラが出る","タッチが効かない・勝手に動く","バッテリーの減りが早い","バッテリーが膨らんでいる","充電できない・充電口の接触が悪い","カメラが映らない・ピントが合わない","背面パネルが割れた","水に濡れた・水没した","電源が入らない・再起動をくり返す","音が出ない・通話の声が聞こえない","ボタンが効かない（電源・音量）","指紋認証・顔認証が使えない","その他・お店で相談したい"],
+    "ゲーム機": ["画面が割れた・映らない","スティックが勝手に動く・反応が悪い","ボタンが反応しない","充電できない","バッテリーの減りが早い","ソフト（カード・ディスク）を読み込まない","本体が熱くなる・ファンの音が大きい","電源が入らない","水に濡れた・飲み物をこぼした","その他・お店で相談したい"]
+  },
+  YEARS: ["1年未満","1〜2年未満","2〜3年未満","3年以上","わからない"],
+  COMMON_PERKS: ["修理総額から1,000円割引","ガラスコーティング無料施工（4,000円相当）"]
+};
+
+/* =========================================================
+   ユーティリティ
+   ========================================================= */
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const DOW = ["日","月","火","水","木","金","土"];
+const pad = n => String(n).padStart(2, "0");
+const ymd = d => `${CONFIG.YEAR}-${pad(CONFIG.MONTH)}-${pad(d)}`;
+const toMin = t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
+const fromMin = m => `${pad(Math.floor(m / 60))}:${pad(m % 60)}`;
+const telHref = t => "tel:" + t.replace(/[^\d+]/g, "");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const dateLabel = (day) => {
+  const dow = new Date(CONFIG.YEAR, CONFIG.MONTH - 1, day).getDay();
+  return `${CONFIG.MONTH}月${day}日（${DOW[dow]}）`;
+};
+function slotsFor(storeId) {
+  const s = CONFIG.STORES[storeId], out = [];
+  for (let m = toMin(s.open); m + CONFIG.SLOT_MINUTES <= toMin(s.close); m += CONFIG.SLOT_MINUTES) out.push(fromMin(m));
+  return out;
+}
+function isDayOpen(storeId, day) {
+  const s = CONFIG.STORES[storeId];
+  const d = new Date(CONFIG.YEAR, CONFIG.MONTH - 1, day);
+  if (day < CONFIG.START_DAY) return false;
+  if (s.closedDays.includes(day)) return false;
+  if (s.closedWeekdays.includes(d.getDay())) return false;
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  if (d < today) return false;
+  return true;
+}
+function isSlotPast(day, time) {
+  const [h, m] = time.split(":").map(Number);
+  return new Date(CONFIG.YEAR, CONFIG.MONTH - 1, day, h, m) <= new Date();
+}
+
+/* =========================================================
+   予約データ（GAS / デモ）
+   ========================================================= */
+const DEMO = !CONFIG.GAS_URL;
+const DEMO_KEY = "telrsv-demo-v1";
+function demoLoad() {
+  try {
+    const v = JSON.parse(localStorage.getItem(DEMO_KEY));
+    if (v) return v;
+  } catch (e) {}
+  // 満枠表示を確認できるよう、サンプルの予約を入れておく
+  const seed = [];
+  for (const st of Object.keys(CONFIG.STORES)) {
+    seed.push({ store: st, date: ymd(8), time: "10:00" }, { store: st, date: ymd(8), time: "10:00" }, { store: st, date: ymd(8), time: "11:00" });
+    seed.push({ store: st, date: ymd(12), time: "13:00" }, { store: st, date: ymd(12), time: "13:00" });
+  }
+  return seed;
+}
+function demoSave(list) { try { localStorage.setItem(DEMO_KEY, JSON.stringify(list)); } catch (e) {} }
+let demoList = DEMO ? demoLoad() : [];
+
+const availCache = {};
+async function fetchAvailability(storeId) {
+  if (DEMO) {
+    const counts = {};
+    demoList.filter(r => r.store === storeId).forEach(r => { const k = `${r.date} ${r.time}`; counts[k] = (counts[k] || 0) + 1; });
+    availCache[storeId] = counts;
+    return counts;
+  }
+  const res = await fetch(`${CONFIG.GAS_URL}?action=availability&store=${encodeURIComponent(storeId)}`);
+  const json = await readJson(res);
+  if (!json.ok) throw new Error(json.error || "availability");
+  availCache[storeId] = json.counts || {};
+  return availCache[storeId];
+}
+// 予約番号：東川口は H、新越谷は S で始まる8桁の英数字（見間違えやすい 0/O/1/I/L は除外）
+function makeId(prefix) {
+  const chars = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"; let id = prefix;
+  const buf = new Uint32Array(7); (window.crypto || window.msCrypto).getRandomValues(buf);
+  buf.forEach(n => id += chars[n % chars.length]);
+  return id;
+}
+async function submitReservation(payload) {
+  if (DEMO) {
+    await new Promise(r => setTimeout(r, 700));
+    const n = demoList.filter(r => r.store === payload.store && r.date === payload.date && r.time === payload.time).length;
+    if (n >= CONFIG.CAPACITY) return { ok: false, error: "full" };
+    demoList.push({ store: payload.store, date: payload.date, time: payload.time });
+    demoSave(demoList);
+    return { ok: true, id: makeId(CONFIG.STORES[payload.store].idPrefix) };
+  }
+  const res = await fetch(CONFIG.GAS_URL, {
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" }, // プリフライトを避けるため text/plain で送信
+    body: JSON.stringify({ action: "reserve", ...payload })
+  });
+  return readJson(res);
+}
+// GASの公開設定ミスなどでJSON以外（ログイン画面など）が返ったときに原因をコンソールに出す
+async function readJson(res) {
+  const text = await res.text();
+  try { return JSON.parse(text); }
+  catch (e) {
+    console.error("[予約] 保存先から想定外の応答がありました。GASのデプロイ設定（実行ユーザー：自分／アクセス：全員）とURL（/exec で終わるもの）を確認してください。", res.status, text.slice(0, 300));
+    return { ok: false, error: "bad_response" };
+  }
+}
+
+/* =========================================================
+   LP 描画
+   ========================================================= */
+(function buildTicks() {
+  const g = $("#ticks"); let h = "";
+  for (let i = 0; i < 60; i++) {
+    const a = i * 6 * Math.PI / 180, r1 = 156, r2 = i % 5 ? 151 : 146;
+    h += `<line class="tick" x1="${160 + r1 * Math.sin(a)}" y1="${160 - r1 * Math.cos(a)}" x2="${160 + r2 * Math.sin(a)}" y2="${160 - r2 * Math.cos(a)}"/>`;
+  }
+  g.innerHTML = h;
+})();
+(function buildStoreCards() {
+  $("#storeCards").innerHTML = Object.entries(CONFIG.STORES).map(([id, s]) => `
+    <article class="store ${s.cls} rv">
+      <div class="store-head"><h3>${s.name}</h3></div>
+      <div class="store-body">
+        <div class="store-perks">
+          <p class="sp-title">12月中の修理で受けられる特典</p>
+          <ul>
+            <li><span class="sp-pre">修理総額から</span><span class="sp-big">1,000円割引</span></li>
+            <li><span class="sp-pre">4,000円相当のガラスコーティング</span><span class="sp-big">無料</span></li>
+            <li class="sp-store"><span class="sp-lim">${s.name}限定</span><span class="sp-pre">${s.giftCard}</span></li>
+          </ul>
+        </div>
+        <dl class="info">
+          <dt>修理受付</dt><dd><strong>${s.open}〜${s.close}</strong></dd>
+          <dt>定休日</dt><dd>${s.holidayText}</dd>
+          <dt>住所</dt><dd>${s.address}</dd>
+          <dt>HP</dt><dd><a href="${s.hp}" target="_blank" rel="noopener">店舗ページを見る</a></dd>
+        </dl>
+        <div class="store-actions">
+          <a class="btn btn-ink tel-btn" href="${telHref(s.tel)}"><span class="t1"><svg><use href="#i-tel"/></svg>電話で相談する</span><span class="t2 tel-num">${s.tel}</span></a>
+          <a class="btn btn-primary" href="#reserve" data-reserve data-store="${id}"><svg><use href="#i-cal"/></svg>この店舗で予約する</a>
+          <a class="map-link" href="${s.map}" target="_blank" rel="noopener">Googleマップで場所を見る</a>
+        </div>
+      </div>
+    </article>`).join("");
+})();
+
+// スクロール演出
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("in"); if (e.target.id === "compare") e.target.classList.add("on"); io.unobserve(e.target); }
+}), { threshold: .2 });
+$$(".rv").forEach(el => io.observe(el));
+const heroOffer = $(".offer");
+new IntersectionObserver(([e]) => $("#dock").classList.toggle("show", !e.isIntersecting && e.boundingClientRect.top < 0)).observe(heroOffer);
+
+/* =========================================================
+   予約フロー
+   ========================================================= */
+const STEPS = ["store", "datetime", "device", "symptom", "years", "contact", "confirm"];
+const state = { store: null, day: null, time: null, devices: [], symptoms: [], memo: "", years: null, name: "", tel: "", agree: false };
+let stepIdx = 0, submitting = false, lastDir = 1;
+
+// プレビュー画面やiframe内など、履歴操作が禁止された環境でも止まらないようにする
+let canHistory = true;
+function safePush() { if (!canHistory) return; try { history.pushState({ rsv: 1 }, "", "#reserve"); } catch (e) { canHistory = false; } }
+function safeReplace(url) { if (!canHistory) return; try { history.replaceState(null, "", url); } catch (e) { canHistory = false; } }
+function inHistory() { try { return canHistory && location.hash === "#reserve"; } catch (e) { return false; } }
+
+function openReserve(preStore) {
+  document.body.classList.add("mode-reserve");
+  if (preStore && CONFIG.STORES[preStore]) { selectStore(preStore, false); goStep(1); }
+  else goStep(state.store ? stepIdx : 0);
+  window.scrollTo(0, 0);
+}
+function closeReserve() {
+  document.body.classList.remove("mode-reserve");
+  if (inHistory()) safeReplace(location.pathname + location.search);
+}
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-reserve]");
+  if (!a) return;
+  e.preventDefault();
+  if (stepIdx >= STEPS.length) resetState();
+  safePush();
+  openReserve(a.dataset.store);
+});
+window.addEventListener("popstate", () => { if (!inHistory()) closeReserve(); else openReserve(); });
+if (inHistory()) openReserve();
+
+$("#rsvClose").onclick = () => { if (inHistory()) { try { history.back(); return; } catch (e) {} } closeReserve(); };
+$("#rsvBack").onclick = () => { if (stepIdx === 0 || stepIdx >= STEPS.length) $("#rsvClose").click(); else goStep(stepIdx - 1); };
+$("#backTop").onclick = e => { e.preventDefault(); resetState(); closeReserve(); window.scrollTo(0, 0); };
+
+function resetState() {
+  Object.assign(state, { store: null, day: null, time: null, devices: [], symptoms: [], memo: "", years: null, name: "", tel: "", agree: false });
+  stepIdx = 0; $("#memo").value = ""; $("#name").value = ""; $("#tel").value = ""; $("#agree").checked = false; $("#agreeBox").classList.remove("checked");
+}
+
+function goStep(i) {
+  lastDir = i >= stepIdx ? 1 : -1;
+  stepIdx = i;
+  const key = i >= STEPS.length ? "done" : STEPS[i];
+  $$(".step").forEach(s => { s.classList.remove("active", "back"); });
+  const el = $(`.step[data-step="${key}"]`);
+  if (lastDir < 0) el.classList.add("back");
+  el.classList.add("active");
+  $("#progress").style.width = (key === "done" ? 100 : (i / STEPS.length) * 100) + "%";
+  $("#rsvFoot").style.display = key === "done" ? "none" : "";
+  $("#rsvBack").style.visibility = key === "done" ? "hidden" : "visible";
+  $("#rsvTitle").textContent = key === "done" ? "予約完了" : "来店予約";
+  if (key === "store") renderStores();
+  if (key === "datetime") renderCalendar(true);
+  if (key === "device") renderDevices();
+  if (key === "symptom") renderSymptoms();
+  if (key === "years") renderYears();
+  if (key === "confirm") renderSummary();
+  $("#submitErr").classList.remove("show");
+  updateFoot();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function updateFoot() {
+  const key = STEPS[stepIdx]; const btn = $("#nextBtn"); let ok = false, pick = "";
+  const s = state.store && CONFIG.STORES[state.store];
+  switch (key) {
+    case "store": ok = !!state.store; pick = s ? `選択中：${s.name}` : ""; break;
+    case "datetime": ok = !!(state.day && state.time); pick = state.day ? `${dateLabel(state.day)} ${state.time || "時間を選んでください"}` : "日付を選んでください"; break;
+    case "device": ok = state.devices.length > 0; pick = ok ? `選択中：${state.devices.join("・")}` : "1つ以上選んでください"; break;
+    case "symptom": {
+      const missing = state.devices.filter(d => !state.symptoms.some(k => k.startsWith(d + "|")));
+      ok = missing.length === 0;
+      pick = ok ? `${state.symptoms.length}件選択中` : (state.devices.length > 1 ? `${missing.join("・")}の症状を選んでください` : "1つ以上選んでください");
+      break;
+    }
+    case "years": ok = !!state.years; pick = state.years ? `選択中：${state.years}` : ""; break;
+    case "contact": ok = state.name.trim().length > 0 && validTel(state.tel); break;
+    case "confirm": ok = state.agree && !submitting; pick = state.agree ? "" : "個人情報の取り扱いへの同意が必要です"; break;
+  }
+  btn.disabled = !ok;
+  if (key === "confirm") btn.innerHTML = submitting ? `<span class="spinner"></span>予約を確定しています` : "この内容で予約を確定する";
+  else btn.textContent = "次へ進む";
+  $("#footPick").textContent = pick;
+}
+$("#nextBtn").onclick = () => {
+  const key = STEPS[stepIdx];
+  if (key === "contact" && !validateContact(true)) return;
+  if (key === "confirm") return doSubmit();
+  goStep(stepIdx + 1);
+};
+const autoNext = () => setTimeout(() => goStep(stepIdx + 1), 260);
+
+/* 1 店舗 */
+function renderStores() {
+  $("#pickStore").innerHTML = Object.entries(CONFIG.STORES).map(([id, s]) => `
+    <button class="sc ${s.cls}" data-id="${id}" aria-pressed="${state.store === id}">
+      <div class="sc-head"><b>${s.name}</b><span class="sc-check"></span></div>
+      <div class="sc-body">
+        <dl><dt>修理受付</dt><dd>${s.open}〜${s.close}</dd><dt>定休日</dt><dd>${s.holidayText}</dd></dl>
+        <div class="sc-camp"><p>この店舗で受けられる12月限定キャンペーン</p>
+          <ul>${CONFIG.COMMON_PERKS.map(p => `<li>${p}</li>`).join("")}<li><b>店舗限定</b>：${s.gift}</li></ul>
+        </div>
+      </div>
+    </button>`).join("");
+  $$("#pickStore .sc").forEach(b => b.onclick = () => { selectStore(b.dataset.id, true); renderStores(); updateFoot(); autoNext(); });
+}
+function selectStore(id, userAction) {
+  if (state.store !== id) { state.day = null; state.time = null; }
+  state.store = id;
+  fetchAvailability(id).catch(() => {});
+}
+
+/* 2 日時 */
+async function renderCalendar(refresh) {
+  const s = CONFIG.STORES[state.store];
+  $("#calStore").textContent = s.name;
+  $("#dtHint").textContent = `修理受付 ${s.open}〜${s.close}／定休日 ${s.holidayText}`;
+  const first = new Date(CONFIG.YEAR, CONFIG.MONTH - 1, 1).getDay();
+  const last = new Date(CONFIG.YEAR, CONFIG.MONTH, 0).getDate();
+  let h = DOW.map((d, i) => `<div class="cal-dow ${i === 0 ? "sun" : i === 6 ? "sat" : ""}">${d}</div>`).join("");
+  for (let i = 0; i < first; i++) h += `<span class="day blank"></span>`;
+  for (let d = 1; d <= last; d++) {
+    const open = isDayOpen(state.store, d);
+    const dow = new Date(CONFIG.YEAR, CONFIG.MONTH - 1, d).getDay();
+    let sub = "";
+    if (!open && s.closedWeekdays.includes(dow)) sub = "定休";
+    else if (!open && d >= CONFIG.START_DAY) sub = "休";
+    h += `<button class="day" data-day="${d}" ${open ? "" : "disabled"} aria-pressed="${state.day === d}" aria-label="${dateLabel(d)}${open ? "" : " 予約不可"}">${d}${sub ? `<small>${sub}</small>` : ""}</button>`;
+  }
+  $("#calGrid").innerHTML = h;
+  $$("#calGrid .day:not(:disabled)").forEach(b => b.onclick = () => {
+    state.day = Number(b.dataset.day); state.time = null;
+    $$("#calGrid .day").forEach(x => x.setAttribute("aria-pressed", x === b));
+    renderSlots(); updateFoot();
+    setTimeout(() => $("#timesBox").scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+  });
+  if (state.day) renderSlots(); else $("#timesBox").hidden = true;
+  if (refresh) { try { await fetchAvailability(state.store); if (state.day) renderSlots(); } catch (e) {} }
+}
+function renderSlots() {
+  const s = CONFIG.STORES[state.store];
+  const counts = availCache[state.store] || {};
+  $("#timesBox").hidden = false;
+  $("#fullNote").classList.remove("show");
+  $("#timesTitle").textContent = `${dateLabel(state.day)}の空き状況`;
+  $("#slotGrid").innerHTML = slotsFor(state.store).map(t => {
+    const n = counts[`${ymd(state.day)} ${t}`] || 0;
+    const left = CONFIG.CAPACITY - n;
+    const past = isSlotPast(state.day, t);
+    const mark = left <= 0 ? `<small class="full">×</small>` : left === 1 ? `<small class="few">△</small>` : `<small class="ok">◎</small>`;
+    return `<button class="slot ${left <= 0 ? "is-full" : ""}" data-t="${t}" data-full="${left <= 0}" ${past ? "disabled" : ""} aria-pressed="${state.time === t}" aria-label="${t} ${left <= 0 ? "空きなし" : left === 1 ? "残りわずか" : "空きあり"}">${t}${mark}</button>`;
+  }).join("");
+  $$("#slotGrid .slot:not(:disabled)").forEach(b => b.onclick = () => {
+    if (b.dataset.full === "true") {
+      state.time = null;
+      $$("#slotGrid .slot").forEach(x => x.setAttribute("aria-pressed", false));
+      showFullNote(b.dataset.t);
+    } else {
+      state.time = b.dataset.t;
+      $("#fullNote").classList.remove("show");
+      $$("#slotGrid .slot").forEach(x => x.setAttribute("aria-pressed", x === b));
+    }
+    updateFoot();
+  });
+}
+function showFullNote(t) {
+  const s = CONFIG.STORES[state.store];
+  $("#fullNoteTitle").textContent = `${dateLabel(state.day)} ${t} はご予約がいっぱいです`;
+  const tel = $("#fullNoteTel"); tel.href = telHref(s.tel); $("span", tel).textContent = `${s.name}に電話で相談する`;
+  const n = $("#fullNote"); n.classList.remove("show"); void n.offsetWidth; n.classList.add("show");
+}
+
+/* 3 機種 */
+function renderDevices() {
+  $("#pickDevice").innerHTML = CONFIG.DEVICES.map(d => `<button class="tile" data-id="${d.id}" aria-pressed="${state.devices.includes(d.id)}"><svg><use href="#${d.icon}"/></svg>${d.label}</button>`).join("");
+  $$("#pickDevice .tile").forEach(b => b.onclick = () => {
+    const id = b.dataset.id, i = state.devices.indexOf(id);
+    if (i >= 0) { state.devices.splice(i, 1); state.symptoms = state.symptoms.filter(k => !k.startsWith(id + "|")); }
+    else state.devices = CONFIG.DEVICES.map(d => d.id).filter(x => x === id || state.devices.includes(x));
+    b.setAttribute("aria-pressed", i < 0);
+    updateFoot();
+  });
+}
+/* 4 症状 */
+function renderSymptoms() {
+  const multi = state.devices.length > 1;
+  $("#pickSymptom").innerHTML = state.devices.map(d => `
+    ${multi ? `<p class="sym-head">${d}の症状</p>` : ""}
+    <div class="chips">${(CONFIG.SYMPTOMS[d] || []).map(x => { const k = d + "|" + x; return `<button class="chip" data-k="${esc(k)}" aria-pressed="${state.symptoms.includes(k)}">${x}</button>`; }).join("")}</div>`).join("");
+  $$("#pickSymptom .chip").forEach(b => b.onclick = () => {
+    const k = b.dataset.k; const i = state.symptoms.indexOf(k);
+    if (i >= 0) state.symptoms.splice(i, 1); else state.symptoms.push(k);
+    b.setAttribute("aria-pressed", i < 0); updateFoot();
+  });
+}
+// 症状を文章にする（1機種なら「a、b」、複数機種なら「iPhone：a、b／ゲーム機：c」）
+function symptomText() {
+  const by = d => state.symptoms.filter(k => k.startsWith(d + "|")).map(k => k.slice(d.length + 1));
+  if (state.devices.length === 1) return by(state.devices[0]).join("、");
+  return state.devices.map(d => `${d}：${by(d).join("、")}`).join("／");
+}
+$("#memo").oninput = e => state.memo = e.target.value;
+/* 5 年数 */
+function renderYears() {
+  $("#pickYears").innerHTML = CONFIG.YEARS.map(y => `<button class="opt" aria-pressed="${state.years === y}">${y}</button>`).join("");
+  $$("#pickYears .opt").forEach(b => b.onclick = () => {
+    state.years = b.textContent;
+    $$("#pickYears .opt").forEach(x => x.setAttribute("aria-pressed", x === b));
+    updateFoot(); autoNext();
+  });
+}
+/* 6 連絡先 */
+const normTel = v => v.replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0)).replace(/[ー－‐−]/g, "-");
+const validTel = v => /^0\d{9,10}$/.test(normTel(v).replace(/[^\d]/g, ""));
+function validateContact(show) {
+  const okN = state.name.trim().length > 0, okT = validTel(state.tel);
+  if (show) { $("#fName").classList.toggle("invalid", !okN); $("#fTel").classList.toggle("invalid", !okT); }
+  return okN && okT;
+}
+$("#name").oninput = e => { state.name = e.target.value; $("#fName").classList.remove("invalid"); updateFoot(); };
+$("#tel").oninput = e => { state.tel = e.target.value; $("#fTel").classList.remove("invalid"); updateFoot(); };
+$("#tel").onblur = () => { if (state.tel) validateContact(true); };
+/* 7 確認 */
+function renderSummary() {
+  const s = CONFIG.STORES[state.store];
+  const rows = [
+    ["店舗", s.name, 0], ["日時", `${dateLabel(state.day)} ${state.time}`, 1], ["機種", state.devices.join("・"), 2],
+    ["症状", esc(symptomText()) + (state.memo.trim() ? `<br><span style="font-weight:500;color:var(--ink-2)">${esc(state.memo.trim())}</span>` : ""), 3],
+    ["利用期間", state.years, 4], ["お名前", esc(state.name.trim()), 5], ["電話番号", esc(normTel(state.tel).trim()), 5]
+  ];
+  $("#summary").innerHTML = rows.map(([k, v, i]) => `<div><dt>${k}</dt><dd>${v}</dd><button class="edit" data-go="${i}">変更</button></div>`).join("");
+  $$("#summary .edit").forEach(b => b.onclick = () => goStep(Number(b.dataset.go)));
+}
+$("#agree").onchange = e => { state.agree = e.target.checked; $("#agreeBox").classList.toggle("checked", state.agree); updateFoot(); };
+
+async function doSubmit() {
+  if (submitting) return;
+  submitting = true; updateFoot();
+  const s = CONFIG.STORES[state.store];
+  const payload = {
+    store: state.store, storeName: s.name, date: ymd(state.day), time: state.time,
+    device: state.devices.join("・"), symptoms: symptomText(), memo: state.memo.trim(),
+    years: state.years, name: state.name.trim(), tel: normTel(state.tel).trim(), agree: state.agree
+  };
+  let res;
+  try { res = await submitReservation(payload); }
+  catch (e) { console.error("[予約] 送信エラー", e); res = { ok: false, error: "network" }; }
+  submitting = false;
+  if (res && res.ok) { renderDone(res.id); goStep(STEPS.length); return; }
+  const err = $("#submitErr");
+  if (res && res.error === "full") {
+    err.innerHTML = `直前にほかのお客様のご予約が入り、${dateLabel(state.day)} ${state.time} は埋まってしまいました。お手数ですが、別の時間をお選びください。<br><button class="edit" style="margin-top:6px;border:0;background:none;color:var(--crimson);font-weight:900;text-decoration:underline;cursor:pointer;padding:0" id="toDt">日時を選び直す</button>`;
+    err.classList.add("show");
+    $("#toDt").onclick = () => { state.time = null; goStep(1); };
+    fetchAvailability(state.store).catch(() => {});
+  } else if (res && res.error === "invalid") {
+    err.innerHTML = `入力内容を確認できなかったため、予約は完了していません（${esc(res.detail || "")}）。お手数ですが入力内容をご確認ください。`;
+    err.classList.add("show");
+  } else {
+    if (res && res.error) console.error("[予約] サーバー応答", res);
+    err.innerHTML = `通信に失敗したため、予約は完了していません。電波の良い場所でもう一度お試しいただくか、${s.name}（<a href="${telHref(s.tel)}">${s.tel}</a>）へお電話ください。`;
+    err.classList.add("show");
+  }
+  updateFoot();
+}
+function renderDone(id) {
+  const s = CONFIG.STORES[state.store];
+  $("#ticket").innerHTML = `
+    <div class="ticket-top"><small>ご予約日時</small><b>${dateLabel(state.day)} ${state.time}</b></div>
+    <dl class="ticket-mid">
+      ${id ? `<div><dt>予約番号</dt><dd class="ticket-id">${esc(id)}</dd></div>` : ""}
+      <div><dt>店舗</dt><dd>${s.fullName}</dd></div>
+      <div><dt>電話番号</dt><dd><a href="${telHref(s.tel)}" class="tel-num">${s.tel}</a></dd></div>
+      <div><dt>機種</dt><dd>${state.devices.join("・")}</dd></div>
+      <div><dt>お名前</dt><dd>${esc(state.name.trim())} 様</dd></div>
+    </dl>`;
+  $("#gift").innerHTML = `
+    <div class="gift-head"><small>12月限定</small><b>ご来店時に受けられる特典</b></div>
+    <ul class="gift-list">
+      <li class="gift-item"><span class="big">1,000<small>円割引</small></span><p>修理総額から割引<span>スマホ・タブレット・ゲーム機の修理が対象</span></p></li>
+      <li class="gift-item"><span class="big">無料</span><p>ガラスコーティング施工<span>通常4,000円相当</span></p></li>
+      <li class="gift-item gift-store ${s.cls}"><span class="big">${s.giftBig}</span><p><span class="lim">${s.name}限定</span>${s.giftTitle}<span>${s.giftSub}</span></p></li>
+    </ul>
+    <div class="gift-cut"></div>
+    <p class="gift-foot">ご来店時に<em>この画面をスタッフにお見せください</em></p>`;
+}
+
+if (DEMO) { const f = document.createElement("div"); f.className = "demo-flag"; f.textContent = "デモモード（保存先未設定）"; document.body.appendChild(f); }
+</script>
+</body>
+</html>
