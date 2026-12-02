@@ -407,7 +407,6 @@ body.mode-reserve #reserve{display:block}
 .gift-foot em{font-style:normal;color:var(--crimson-deep)}
 .ticket-id{font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:.08em;color:var(--crimson)}
 .welcome{font-size:18px;font-weight:900;margin:22px 0 8px}
-.demo-flag{position:fixed;top:64px;left:50%;transform:translateX(-50%);z-index:60;background:var(--sun);color:var(--ink);font-size:10px;font-weight:900;padding:2px 10px;border-radius:999px;opacity:.9;pointer-events:none}
 .spinner{width:20px;height:20px;border:3px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 
@@ -800,19 +799,15 @@ function isSlotPast(day, time) {
    予約データ（GAS / デモ）
    ========================================================= */
 const DEMO = !CONFIG.GAS_URL;
-const DEMO_KEY = "telrsv-demo-v1";
+const DEMO_KEY = "telrsv-demo-v2";
+// これまでのテスト予約（旧データ）を削除
+try { localStorage.removeItem("telrsv-demo-v1"); } catch (e) {}
 function demoLoad() {
   try {
     const v = JSON.parse(localStorage.getItem(DEMO_KEY));
-    if (v) return v;
+    if (Array.isArray(v)) return v;
   } catch (e) {}
-  // 満枠表示を確認できるよう、サンプルの予約を入れておく
-  const seed = [];
-  for (const st of Object.keys(CONFIG.STORES)) {
-    seed.push({ store: st, date: ymd(8), time: "10:00" }, { store: st, date: ymd(8), time: "10:00" }, { store: st, date: ymd(8), time: "11:00" });
-    seed.push({ store: st, date: ymd(12), time: "13:00" }, { store: st, date: ymd(12), time: "13:00" });
-  }
-  return seed;
+  return [];
 }
 function demoSave(list) { try { localStorage.setItem(DEMO_KEY, JSON.stringify(list)); } catch (e) {} }
 let demoList = DEMO ? demoLoad() : [];
@@ -1202,7 +1197,6 @@ function renderDone(id) {
     <p class="gift-foot">ご来店時に<em>この画面をスタッフにお見せください</em></p>`;
 }
 
-if (DEMO) { const f = document.createElement("div"); f.className = "demo-flag"; f.textContent = "デモモード（保存先未設定）"; document.body.appendChild(f); }
 </script>
 </body>
 </html>
