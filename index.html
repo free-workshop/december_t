@@ -777,7 +777,7 @@ const dateLabel = (day) => {
 };
 function slotsFor(storeId) {
   const s = CONFIG.STORES[storeId], out = [];
-  for (let m = toMin(s.open); m + CONFIG.SLOT_MINUTES <= toMin(s.close); m += CONFIG.SLOT_MINUTES) out.push(fromMin(m));
+  for (let m = toMin(s.open); m <= toMin(s.close); m += CONFIG.SLOT_MINUTES) // 受付終了時刻ちょうども予約可 out.push(fromMin(m));
   return out;
 }
 function isDayOpen(storeId, day) {
